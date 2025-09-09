@@ -81,6 +81,8 @@ pandoc posts/*.md -o sam_altman_blog.epub --toc --toc-depth=1 --metadata title="
 
 Thanks to Sam Altman for maintaining his insightful blog and making the content publicly available.
 
+**Note:** I tried to send a message to Sam Altman to notify him of this project, but I didn't find any way to send him a message. In case he wants this project to be removed for any reason, he can write me on LinkedIn: https://www.linkedin.com/in/giuliopeloso/ (I don't put here my email for spam reasons)
+
 ## Notes
 
 - Some images may have malformed URLs and won't download, but text content is preserved
